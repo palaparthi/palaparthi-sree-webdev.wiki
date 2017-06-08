@@ -19,11 +19,13 @@
 
 3. Click on any of the TV series displayed in the search results to view details of that particular TV Series.
 
-![home](images/home.png)
+**Screenshots**
 
-![search](images/search.png)
+[[images/home.png]]
 
-![details](images/details.png)
+[[images/search.png]]
+
+[[images/details.png]]
 
 
 
