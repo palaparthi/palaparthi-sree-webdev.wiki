@@ -1,3 +1,6 @@
+**Link to test:**
+[Prototype](https://webdev5610-project-trendtv.herokuapp.com/project/index.html#!/)
+
 1. Steps to test - A user searching for list of domain objects( TV series):
 - Navigate to the home page
 - Click on 'Login' on the top right side of the Navbar
